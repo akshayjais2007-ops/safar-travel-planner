@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node dependencies (keep frontend/dist for single-server deploy without Node)
+node_modules/
+frontend/node_modules/
+
+# OS & logs
+.DS_Store
+*.log
